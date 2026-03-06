@@ -1,0 +1,10 @@
+# Output and source files (user-specific)
+outputs/
+sources/
+
+# OS files
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
